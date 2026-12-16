@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kevincleary274/polyodds-ai",
+  "title": "PolyOdds AI — Prediction Market Data & AI Estimates",
+  "description": "Blind AI forecasts for Polymarket markets, graded publicly. Free public tools, no key needed.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.polyoddsai.com/developers?utm_source=mcp-registry&utm_medium=directory&utm_campaign=main-2026-12-16",
+  "repository": {
+    "url": "https://github.com/kevincleary274/polyodds-ai-skill",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.polyoddsai.com/api/mcp"
+    }
+  ]
+}
